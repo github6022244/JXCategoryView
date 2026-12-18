@@ -1,0 +1,11 @@
+Target dependency graph (4 targets)
+Target 'AllExcludingTests' in project 'Aggregate'
+➜ Explicit dependency on target 'JXCategoryView-product' in project 'JXCategoryView'
+➜ Explicit dependency on target 'JXCategoryView' in project 'JXCategoryView'
+➜ Explicit dependency on target 'JXCategoryView_JXCategoryView' in project 'JXCategoryView'
+Target 'JXCategoryView-product' in project 'JXCategoryView'
+➜ Explicit dependency on target 'JXCategoryView' in project 'JXCategoryView'
+➜ Explicit dependency on target 'JXCategoryView_JXCategoryView' in project 'JXCategoryView'
+Target 'JXCategoryView' in project 'JXCategoryView'
+➜ Explicit dependency on target 'JXCategoryView_JXCategoryView' in project 'JXCategoryView'
+Target 'JXCategoryView_JXCategoryView' in project 'JXCategoryView' (no dependencies)

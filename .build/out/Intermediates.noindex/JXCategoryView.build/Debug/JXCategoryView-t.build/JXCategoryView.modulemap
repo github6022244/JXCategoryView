@@ -1,0 +1,4 @@
+module JXCategoryView {
+umbrella "/Users/GG/Desktop/Work/iOS/DevToolkit/JXCategoryView/JXCategoryView/Classes/Sources"
+export *
+}
