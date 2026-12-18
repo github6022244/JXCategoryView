@@ -8,11 +8,11 @@
 
 Pod::Spec.new do |s|
   s.name             = 'JXCategoryView'
-  s.version          = '1.6.9'
+  s.version          = '1.6.10'
   s.summary          = '发布到 GGPodSpecs 的 JXCategoryView'
 
   s.description      = <<-DESC
-发布到 GGPodSpecs 的 JXCategoryView,原仓库地址:https://github.com/pujiaxin33/JXCategoryView
+发布到 GGPodSpecs 的 JXCategoryView,原仓库地址:https://github.com/pujiaxin33/JXCategoryView,使用代码版本:1.6.9
                        DESC
 
   s.homepage         = 'https://github.com/github6022244/JXCategoryView.git'
