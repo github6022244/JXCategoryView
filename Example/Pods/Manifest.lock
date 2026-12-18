@@ -1,0 +1,16 @@
+PODS:
+  - JXCategoryView (0.1.0)
+
+DEPENDENCIES:
+  - JXCategoryView (from `../`)
+
+EXTERNAL SOURCES:
+  JXCategoryView:
+    :path: "../"
+
+SPEC CHECKSUMS:
+  JXCategoryView: 3620abfc0d9a0a8dbb013fdfa00fca0a4a97dca8
+
+PODFILE CHECKSUM: 3f26509b88483180c223df9c64e7124e69d48316
+
+COCOAPODS: 1.17.0

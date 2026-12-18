@@ -1,0 +1,6 @@
+framework module Pods_JXCategoryView_Tests {
+  umbrella header "Pods-JXCategoryView_Tests-umbrella.h"
+
+  export *
+  module * { export * }
+}
