@@ -8,7 +8,7 @@
 
 Pod::Spec.new do |s|
   s.name             = 'JXCategoryView'
-  s.version          = '1.6.11'
+  s.version          = '1.6.12'
   s.summary          = '发布到 GGPodSpecs 的 JXCategoryView'
 
   s.description      = <<-DESC
