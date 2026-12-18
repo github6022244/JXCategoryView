@@ -1,9 +1,9 @@
 {
   "name": "JXCategoryView",
-  "version": "0.1.0",
-  "summary": "A short description of JXCategoryView.",
-  "description": "TODO: Add long description of the pod here.",
-  "homepage": "https://github.com/github6022244/JXCategoryView",
+  "version": "1.6.9",
+  "summary": "发布到 GGPodSpecs 的 JXCategoryView",
+  "description": "发布到 GGPodSpecs 的 JXCategoryView,原仓库地址:https://github.com/pujiaxin33/JXCategoryView",
+  "homepage": "https://github.com/github6022244/JXCategoryView.git",
   "license": {
     "type": "MIT",
     "file": "LICENSE"
@@ -13,10 +13,21 @@
   },
   "source": {
     "git": "https://github.com/github6022244/JXCategoryView.git",
-    "tag": "0.1.0"
+    "tag": "1.6.9"
   },
   "platforms": {
-    "ios": "10.0"
+    "ios": "15.0"
   },
-  "source_files": "JXCategoryView/Classes/**/*"
+  "swift_versions": [
+    "4.2",
+    "5.0"
+  ],
+  "requires_arc": true,
+  "source_files": "JXCategoryView/Classes/Sources/**/*.{h,m,swift}",
+  "resource_bundles": {
+    "JXCategoryView": [
+      "JXCategoryView/Classes/Sources/PrivacyInfo.xcprivacy"
+    ]
+  },
+  "swift_version": "5.0"
 }
