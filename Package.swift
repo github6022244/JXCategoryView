@@ -19,14 +19,17 @@ let package = Package(
             resources: [
                 .process("PrivacyInfo.xcprivacy")
             ],
-            publicHeadersPath: ".",
+            publicHeadersPath: "include",
             cSettings: [
                 .headerSearchPath("."),
                 .headerSearchPath("Base"),
                 .headerSearchPath("Common"),
                 .headerSearchPath("Dot"),
                 .headerSearchPath("Image"),
+                .headerSearchPath("include"),
+                .headerSearchPath("include/JXCategoryView"),
                 .headerSearchPath("Indicator"),
+                .headerSearchPath("Indicator/IndicatorViews"),
                 .headerSearchPath("Number"),
                 .headerSearchPath("RLTManager"),
                 .headerSearchPath("Title"),
